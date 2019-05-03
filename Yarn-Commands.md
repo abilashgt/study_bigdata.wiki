@@ -1,2 +1,2 @@
-List applications
-### yarn application -list 
+### Overview
+yarn application -list  =  list applicatiouns 
